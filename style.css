@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f3f4;
+}
+
+.topbar {
+    height: 64px;
+    background: #f6f8fc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.search {
+    width: 50%;
+    padding: 12px 20px;
+    border-radius: 24px;
+    border: none;
+    background: #eaf1fb;
+    font-size: 14px;
+}
+
+.layout {
+    display: flex;
+    height: calc(100vh - 64px);
+}
+
+.sidebar {
+    width: 260px;
+    padding: 15px;
+}
+
+.compose {
+    background: #c2e7ff;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    width: 100%;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    padding: 10px 15px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.menu li.active {
+    background: #d3e3fd;
+    font-weight: bold;
+}
+
+.content {
+    flex: 1;
+    background: #fff;
+    border-radius: 20px 0 0 0;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+
+.tab {
+    padding: 15px 20px;
+    cursor: pointer;
+}
+
+.tab.active {
+    border-bottom: 3px solid #1a73e8;
+    font-weight: bold;
+}
+
+.badge {
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 11px;
+    margin-left: 6px;
+    color: white;
+}
+
+.green { background: #34a853; }
+.blue { background: #1a73e8; }
+.orange { background: #fbbc04; }
+
+.emails {
+    font-size: 14px;
+}
+
+.email {
+    display: grid;
+    grid-template-columns: 30px 30px 200px 1fr 80px;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.email:hover {
+    background: #f1f3f4;
+}
+
+.email.unread {
+    background: #ffffff;
+    font-weight: bold;
+}
+
+.from {
+    white-space: nowrap;
+}
+
+.text {
+    color: #555;
+}
+
+.date {
+    text-align: right;
+    color: #666;
+}
+
+.active{
+    display: flex;
+    gap: 10px;
+}
